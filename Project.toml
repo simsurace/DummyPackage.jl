@@ -1,0 +1,4 @@
+name = "DummyPackage"
+uuid = "882a3af8-d980-4c55-9f50-32e36aa1192e"
+authors = ["Simone Carlo Surace <simsurace@gmx.net>"]
+version = "0.1.0"
